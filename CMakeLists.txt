@@ -11,3 +11,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 add_executable(problem_a
     problem_a/main.cpp
 )
+
+add_executable(problem_b
+    problem_b/main.cpp
+)
