@@ -38,3 +38,7 @@ add_executable(problem_g
 add_executable(problem_h
     problem_h/main.cpp
 )
+
+add_executable(problem_i
+    problem_i/main.cpp
+)
