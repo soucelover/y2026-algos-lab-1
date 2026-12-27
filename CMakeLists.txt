@@ -1,7 +1,6 @@
 cmake_minimum_required(VERSION 3.23)
 
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
-set(CMAKE_CXX_CLANG_TIDY "clang-tidy")
 
 project(lab)
 
@@ -18,4 +17,8 @@ add_executable(problem_b
 
 add_executable(problem_c
     problem_c/main.cpp
+)
+
+add_executable(problem_d
+    problem_d/main.cpp
 )
