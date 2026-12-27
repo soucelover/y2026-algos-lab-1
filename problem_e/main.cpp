@@ -23,7 +23,7 @@ int main() {
   for (std::size_t i = 0; i < 100; ++i) {
     double ratio = (lo + hi) / 2;
 
-    for (std::size_t j = 0; j < n; ++j) {
+    for (std::size_t i = 0; i < n; ++i) {
       scores[i] = {pairs[i].first - ratio * pairs[i].second, i + 1};
     }
 
